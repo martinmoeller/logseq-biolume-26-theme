@@ -1,6 +1,6 @@
 # Biolume 26 Theme
 
-A hip and stylish Logseq theme designed for 2026, blending **Digital Flora** aesthetics with **Electric Bioluminescence** to create a workspace that feels both organic and futuristic.
+A futuristic organic theme blending Digital Flora with Electric Bioluminescence aesthetics. Features Neo-Mint and Electric Violet accents in dark mode, Deep Teal and Coral in light mode.
 
 ## ✨ Features
 
