@@ -20,12 +20,12 @@ A hip and stylish Logseq theme designed for 2026, blending **Digital Flora** aes
 - **Neon-bordered tags** with hover animations
 - **Themed code blocks** with a matching syntax palette
 - **Colored task markers** (TODO/LATER, NOW/DOING, WAITING)
-- **Accent details**: text selection, scrollbars, highlights, quotes, active block
+- **Accent details**: text selection, scrollbars, highlights, and quotes
 - **Readable contrasts** in light mode and respect for `prefers-reduced-motion`
 
 ### 🎛️ Customizing
 
-All design decisions are exposed as `--biolume-*` variables (radius, glow, tag and code colors).
+Use `--biolume-*` variables to adjust corner radius, glow, tags, and code colors.
 Override them in your `logseq/custom.css`, e.g.:
 
 ```css
@@ -64,54 +64,22 @@ For advanced users who want to customize:
 2. Paste into your `logseq/custom.css` file
 3. Modify as desired
 
-## 🎨 Color Palette
-
-### Light Mode
-- **Primary**: Deep Teal (#008080)
-- **Secondary**: Coral (#FF6B6B)
-- **Background**: Cloud Dancer (#F5F7FA)
-- **Text**: Charcoal (#2D3436)
-
-### Dark Mode
-- **Primary**: Neo-Mint (#00FFC2)
-- **Secondary**: Electric Violet (#9D65FF)
-- **Background**: Midnight Teal (#051419)
-- **Text**: Slate (#E2E8F0)
-
 ## 📸 Screenshots
 
 ### Light Mode - "Cloud Dancer"
-![Biolume 26 Light Mode](./screenshots/screenshot-light.png)
+![Biolume 26 Light Mode](https://raw.githubusercontent.com/martinmoeller/logseq-biolume-26-theme/HEAD/screenshots/screenshot-light.png)
 
 ### Dark Mode - "Midnight Biolume"
-![Biolume 26 Dark Mode](./screenshots/screenshot-dark.png)
+![Biolume 26 Dark Mode](https://raw.githubusercontent.com/martinmoeller/logseq-biolume-26-theme/HEAD/screenshots/screenshot-dark.png)
 
-The screenshots showcase the theme's key features including typography hierarchy, syntax highlighting, task management, tags, and the distinctive color palette in both modes.
+## Development
 
-## 🤝 Contributing
+Open `preview.html` to compare modes. Keep both CSS files self-contained for manual installation. Run `npm test` with Node.js 20 or newer to check shared styles and text contrast for task markers and code. No dependency installation is required.
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/martinmoeller/logseq-biolume-26-theme/issues).
+[Report an issue or suggest a feature](https://github.com/martinmoeller/logseq-biolume-26-theme/issues).
 
 ## 📝 License
 
 Copyright © 2026 [Martin Möller](mailto:moellervdm@gmail.com)
 
 This project is [MIT](./LICENSE) licensed.
-
-## 💖 Support
-
-If you like this theme, please consider:
-- ⭐ Starring the repository
-- 🐛 Reporting bugs
-- 💡 Suggesting new features
-- 🔀 Contributing improvements
-
-## 🔗 Links
-
-- [Logseq](https://logseq.com/)
-- [Report an Issue](https://github.com/martinmoeller/logseq-biolume-26-theme/issues)
-- [View Releases](https://github.com/martinmoeller/logseq-biolume-26-theme/releases)
-
----
-
-Made with 💚 for the Logseq community

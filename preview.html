@@ -9,7 +9,8 @@
     <style>
         /* Mock Logseq Structure for Preview */
         body {
-            padding: 2rem;
+            padding: clamp(1rem, 4vw, 2rem);
+            overflow-wrap: anywhere;
             max-width: 800px;
             margin: 0 auto;
         }
@@ -37,23 +38,8 @@
             color: var(--ls-primary-background-color);
         }
 
-        .page {
-            margin-top: 2rem;
-        }
-
-        .block-h1 {
-            font-family: var(--biolume-font-heading);
-            font-size: 2em;
-            font-weight: bold;
+        h1 {
             color: var(--ct-primary-color);
-            margin-bottom: 1rem;
-        }
-
-        .block-h2 {
-            font-family: var(--biolume-font-heading);
-            font-size: 1.5em;
-            font-weight: 600;
-            margin-top: 1.5rem;
         }
 
         .bullet-container {
@@ -69,20 +55,15 @@
             margin-top: 8px;
             margin-right: 10px;
             flex-shrink: 0;
-            transition: all 0.3s;
         }
 
         .content {
+            min-width: 0;
             line-height: 1.6;
         }
 
         .tag {
             cursor: pointer;
-        }
-
-        .highlight {
-            background-color: var(--ct-highlight-color);
-            padding: 0 2px;
         }
 
         a {
@@ -102,6 +83,11 @@
             height: 14px;
             border: 1px solid;
             vertical-align: -2px;
+        }
+
+        .form-checkbox:checked + span {
+            text-decoration: line-through;
+            color: var(--ls-secondary-text-color);
         }
 
         mark {
@@ -129,6 +115,7 @@
             font-family: monospace;
             padding: 0.75rem 1rem;
             white-space: pre;
+            overflow-x: auto;
             border: 1px solid;
         }
 
@@ -141,7 +128,6 @@
             margin-top: 3rem;
             font-size: 0.8em;
             color: var(--ls-secondary-text-color);
-            opacity: 0.7;
         }
     </style>
     <script>
@@ -161,8 +147,8 @@
         <button onclick="setTheme('dark')">Dark Mode</button>
     </div>
 
-    <div class="page">
-        <div class="block-h1">Journal: Feb 3rd, 2026</div>
+    <main>
+        <h1>Journal: Feb 3rd, 2026</h1>
 
         <div class="bullet-container">
             <div class="bullet"></div>
@@ -176,14 +162,11 @@
             <div class="content">
                 Things to do:
                 <br>
-                <input type="checkbox" class="form-checkbox" checked> <span
-                    style="text-decoration: line-through; opacity: 0.6;">Rename Package</span>
+                <label><input type="checkbox" class="form-checkbox" checked> <span>Rename Package</span></label>
                 <br>
-                <input type="checkbox" class="form-checkbox" checked> <span
-                    style="text-decoration: line-through; opacity: 0.6;">Add Copyright for Martin Möller</span>
+                <label><input type="checkbox" class="form-checkbox" checked> <span>Add Copyright for Martin Möller</span></label>
                 <br>
-                <input type="checkbox" class="form-checkbox" checked> <span
-                    style="text-decoration: line-through; opacity: 0.6;">Add Email: moellervdm@gmail.com</span>
+                <label><input type="checkbox" class="form-checkbox" checked> <span>Add Email: moellervdm@gmail.com</span></label>
             </div>
         </div>
 
@@ -196,7 +179,7 @@
                 <br>
                 <span class="block-marker WAITING">WAITING</span> Feedback on <span class="block-ref">block reference</span>
                 <br>
-                <input type="checkbox" class="form-checkbox"> Open task
+                <label><input type="checkbox" class="form-checkbox"><span> Open task</span></label>
             </div>
         </div>
 
@@ -212,7 +195,7 @@
 }</div></div>
             </div>
         </div>
-    </div>
+    </main>
 
     <footer>
         &copy; 2026 Martin Möller (moellervdm@gmail.com)

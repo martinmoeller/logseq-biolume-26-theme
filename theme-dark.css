@@ -15,15 +15,16 @@ html[data-theme='dark'],
   --biolume-speed: 0.2s;
   --biolume-glow: 0 0 3px rgba(0, 255, 194, 0.6);
   --biolume-glow-strong: 0 0 10px #00FFC2;
-  --biolume-tag-text: #9D65FF;                  /* Electric Violet */
+  --biolume-tag-text: #B794FF;                  /* Electric Violet */
   --biolume-tag-bg: rgba(157, 101, 255, 0.1);
   --biolume-tag-border: #9D65FF;
   --biolume-code-bg: #0F2D35;
-  --biolume-code-comment: #5E7F88;
+  --biolume-code-comment: #85A4AC;
   --biolume-code-keyword: #B794FF;
   --biolume-code-string: #5CFFD6;
   --biolume-code-number: #FFD93D;
   --biolume-code-def: #7CC4FF;
+  --biolume-task-active: var(--ct-warning-color);
   --biolume-checkbox-bg: transparent;
   --biolume-checkbox-border: #00FFC2;
   --biolume-check-icon: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='%23051419' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");
@@ -103,7 +104,8 @@ h1, h2, h3, h4, h5, h6,
 }
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+.form-checkbox:focus-visible {
   outline: 2px solid var(--ct-primary-color);
   outline-offset: 2px;
 }
@@ -122,6 +124,12 @@ button:focus-visible {
 
 .bullet-container:hover .bullet {
   box-shadow: var(--biolume-glow-strong);
+}
+
+/* Keep the block editor's left edge clear without moving the caret. */
+.editor-inner textarea {
+  box-shadow: none !important;
+  border-left-color: transparent !important;
 }
 
 .block-ref {
@@ -182,16 +190,16 @@ a.tag:hover {
 
 .block-marker.TODO,
 .block-marker.LATER {
-  color: var(--ct-primary-color);
+  color: var(--ls-link-text-color);
 }
 
 .block-marker.DOING,
 .block-marker.NOW {
-  color: var(--ct-warning-color);
+  color: var(--biolume-task-active);
 }
 
 .block-marker.WAITING {
-  color: var(--ct-secondary-color);
+  color: var(--biolume-tag-text);
 }
 
 /* Code blocks */
